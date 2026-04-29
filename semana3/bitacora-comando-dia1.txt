@@ -42,9 +42,9 @@ Respuesta: git add .
 
 9. Comando usado para crear commit:
 
-Respuesta:
+Respuesta:git commit -m "Algoritmos simples con JavaScript semana 3 día 1"   
 
 10. Comando usado para publicar la rama:
 
-Respuesta:
+Respuesta:git push -u origin manuel_santiago_garzon_ramos
 
