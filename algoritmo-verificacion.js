@@ -1,4 +1,4 @@
-const fuente = "confiable"
+const fuente = "Verificación de una noticia antes de compartirla con otros usuarios"
 let informacionVerificada = true
 
 console.log("Algoritmo de verificación de información")

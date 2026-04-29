@@ -1,47 +1,50 @@
 Conceptos básicos de JavaScript – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Manuel Santiago Garzón Ramos 
+Fecha:29/04/2026
+Nombre de la rama:manuel_santiago_garzon_ramos
 
 Responde con tus propias palabras.
 
 1. ¿Qué es JavaScript?
 
-Respuesta:
+Respuesta: Es un lenguaje de programación ligero que permite la interacción con los elementos dentro de paginas web.
 
 2. ¿Qué permite hacer Node.js en esta clase?
 
-Respuesta:
+Respuesta:Me permite abrir los archivos .js dentro de mi dispositivo y editor de codigo como Cursor o VS Code.
 
 3. ¿Qué hace el comando node algoritmo-verificacion.js?
 
-Respuesta:
+Respuesta: El comando node algoritmo-verificacion.js ejecuta el archivo mismo en la terminal de GitBash/PowerShell o CMD.
 
 4. ¿Qué es una variable?
 
-Respuesta:
+Respuesta: Es un contenedor o caja que se utiliza para almacenar datos en la memoria que pueden ser utlizados o 
+modificados posteriormente.  
 
 5. ¿Para qué se usa const?
 
-Respuesta:
+Respuesta: Es una  variable cuyo valor no puede ser reasignado.
 
 6. ¿Para qué se usa let?
 
-Respuesta:
+Respuesta: Es una variable cuyo valor puede ser cambiado o reasignado posteriormente.
 
 7. ¿Qué significa if?
 
-Respuesta:
+Respuesta: Significa Si, por ejemplo: Si esto pasa entonces da este resutado. 
 
 8. ¿Qué significa else?
 
-Respuesta:
+Respuesta: Significa Si No, quiere decir que Si No se cumplieron las condiciones para que se diera el if, entonces resulta else.
 
 9. ¿Por qué una decisión en programación se parece a una decisión responsable en internet?
 
-Respuesta:
+Respuesta: Porque en programación ejecutar mal un comando trae resultados incorrectos, entonces en internet realizar una mala
+ acción traera malas consecuencias.
 
 10. ¿Cómo se relaciona este ejercicio con la verificación de información?
 
-Respuesta:
+Respuesta: El ejercicio directamente vertifica si se cumplen unas condiciones para un Si:if, y por el contrario nos dara un Si No:else, 
+es una verificación directa.
